@@ -1,0 +1,223 @@
+@keyframes fadein {
+    0% {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    50% {
+        opacity: 1;
+        transform: translateX(30px);
+    }
+    100%{
+        opacity: 2;
+        transform: translateX(40px);
+    }
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html, body { 
+    height: 100%;
+}
+/*шапка сайта*/
+body {
+    font-family: URW Chancery L, cursive; /*шрифт на всем сайте*/
+}
+.header {
+    background-color: blanchedalmond;
+    color: rgb(47, 19, 19);
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center; /*расположение кнопок меню*/
+    justify-content: center;
+}
+.nav a { /*стиль кнопок меню*/
+    color: rgb(47, 19, 19); 
+    margin: 5px 10px;
+    text-decoration: none; /*не подчеркнутые ссылки*/
+    padding: 3px 6px;
+    border-radius: 10px;
+    transition: 1s;
+}
+.nav a:hover {
+    background-color: rgb(253, 201, 124);
+    color: rgb(50, 45, 45);/*цвет текста меню при наведении*/
+    margin: 5px 10px;
+    text-decoration: none;
+    transition: 1s;
+}
+img{
+    height: 250px;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/*блок 1 */
+
+.blok1 {
+    margin: 60px 30px 30px 30px; /* Исправлены пробелы между значениями */
+    display: flex;
+    justify-content: center; 
+    align-items: center; /* Выравнивание по вертикали */
+    gap: 30px; /* Расстояние между картинкой и текстом */
+}
+
+.img-blok1 {
+    width: 250px;
+    height: auto; /* Сохраняет пропорции */
+}
+
+.text-blok1 {
+    font-size: 18px;
+    flex: 1; /* Текст занимает оставшееся пространство */
+}
+
+/*стилизация карточек товара*/
+.blok2{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    margin: 30px;
+}
+.titl-blok2 {
+    margin-bottom: 30px;
+}
+.top-block2 {
+    text-align: center;
+    padding: 30px;
+}
+
+.card {
+    width: 300px;
+    border: 2px solid  rgb(253, 201, 124);
+    border-color: rgb(200, 162, 9);
+    border-radius: 20px;
+    transition: 1s;
+    padding: 25px;
+
+}
+.card img {
+    width: 250px;
+}
+.card :hover {
+-webkit-box-shadow: -21px -21px 33px 9px rgba(251, 227, 167, 0.45);/*тени карточек товара актив вижион*/
+-moz-box-shadow: -21px -21px 33px 9px rgba(251, 227, 167, 0.45);
+box-shadow: -21px -21px 33px 9px rgba(251, 227, 167, 0.45);
+}
+.card-text {
+    font-size: 20px;
+    font-family: URW Chancery L, cursive;
+    margin-top: 20px;/* отступ сверху*/
+}
+.block3 {
+  padding: 40px;
+}
+
+.block3 h2 {
+  color:#2a2826;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.applications-list {
+  list-style: none;
+  gap: 40px; /* Расстояние между блоками */
+  display: flex;
+}
+
+.application-item {
+  background: rgb(245, 244, 242);
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 6px;
+  flex: 1; /* Блоки растягиваются равномерно */
+  min-width: 180px; /* Минимальная ширина блока */
+}
+
+.app-content h3 {
+  color: rgb(24, 24, 24);
+  margin: 0 0 10px 0;
+}
+
+.app-content p {
+  color:  rgb(24, 24, 24);
+  margin: 0;
+  line-height: 1.5;
+}
+
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto; /* центрирует */
+  padding: 0 15px; /* отступы по бокам на мобильных */
+}
+
+/* подвал*/
+.footer {
+    background-color: blanchedalmond;
+    color: rgb(130, 32, 32);
+    display: flex;
+    justify-content: space-around;
+    font-family: URW Chancery L, cursive;
+    font-size: 18px;
+    height: 60px; /* высота  блока*/
+    align-items: center;
+}
+
+/* адаптация сайта под разный экран*/
+@media (min-width:300px) and (max-width:1200px) {
+    .header { /* меню*/
+    height: 200px;
+    display: flex;
+    flex-direction: row;
+    align-items: center; /*расположение кнопок меню*/
+    justify-content: center;
+}
+.nav a { /*стиль кнопок меню*/
+    display: block;
+}
+.nav { /*стиль кнопок меню*/
+    display: flex;
+    flex-direction: column;
+
+}
+    /* блок 1*/
+  .blok1 {  
+    flex-direction: column;
+    align-items: center; /* карточки встают при смещении по центру*/
+  }
+  .text-blok1 {
+    font-size: 14px;
+  }
+    .card-text {
+    margin-top: 16px;/* отступ сверху*/
+}
+
+ /* карточки*/ 
+.blok2 {
+    flex-direction: column;
+    align-items: center; /* карточки встают при смещении по центру*/
+}
+  .card-text {
+    font-size: 14px;
+}
+.card button{ /*стилизация кнопки купить*/
+    font-size: 14px;
+}
+.card {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+/* футер*/
+.footer {
+    flex-direction: column;
+    align-items: center; /* карточки встают при смещении по центру*/
+}
+}
+
